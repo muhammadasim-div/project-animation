@@ -1,0 +1,16 @@
+div {
+  width: 100px;
+  height: 100px;
+  background: red;
+  position: relative;
+  animation: myfirst;
+  animation-delay: 2s;
+  animation-duration: 10s;
+}
+@keyframes myfirst {
+  0%   {background: red; left: 0px; top: 0px;}
+  25%  {background: yellow; left: 1100px; top: 0px;}
+  50%  {background: blue; left: 1100px; top: 500px;}
+  75%  {background: green; left: 0px; top: 500px;}
+  100% {background: red; left: 0px; top: 0px;}
+}
